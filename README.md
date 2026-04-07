@@ -33,8 +33,8 @@ A Puppet manifest file that manages user accounts and groups on the server. It c
 
 ## Requirements
 
-- [Puppet](https://www.puppet.com/) installed on the target node
-- A Debian/Ubuntu-based system (uses `apt`-compatible package names such as `apache2` and `mariadb-server`)
+- Puppet installed on the server
+- An Ubuntu-based system
 
 ## Running the Files
 With sudo permissions, use the command
